@@ -8,10 +8,6 @@
 모델은 [서비스](#service)를 통해 내부에서 생성되어 되어 디스크로부터 로드/저장한다. 외부에서 생성할 수도 있다.
 ```kotlin
 //ModelExample.kt
-import io.github.inggameteam.inggame.utils.Model
-import org.bukkit.Bukkit
-import org.bukkit.Location
-import org.bukkit.World
 
 @Model
 class LocationModel(
