@@ -2,7 +2,7 @@
 
 ## Model
 
-모델은 Bson(Binary JSON) POJO(Plain-Old-Java-Object)을 통해서 직렬화, 역직렬화 됩니다.
+모델은 Bson*(Binary JSON)* POJO*(Plain-Old-Java-Object)*을 통해서 직렬화, 역직렬화 됩니다.
 모델은 외부에서 생성할 수 있고, [서비스](#service)를 통해 내부에서 생성되어 되어 디스크로부터 로드/저장합니다.
 ```kotlin
 //ModelExample.kt
