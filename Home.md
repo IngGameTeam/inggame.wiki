@@ -2,8 +2,10 @@
 
 ## Model
 
-모델은 Bson _(Binary JSON)_ POJO _(Plain-Old-Java-Object)_ 을 통해서 직렬화, 역직렬화 됩니다.
-모델은 외부에서 생성할 수 있고, [서비스](#service)를 통해 내부에서 생성되어 되어 디스크로부터 로드/저장합니다.
+`@Model` 어노테이션이 있는 데이터 클래스를 모델이라고 한다.  
+
+모델은 Bson _(Binary JSON)_ 으로 직렬화, 역직렬화 된다.  
+모델은 [서비스](#service)를 통해 내부에서 생성되어 되어 디스크로부터 로드/저장한다. 외부에서 생성할 수도 있다.
 ```kotlin
 //ModelExample.kt
 import io.github.inggameteam.inggame.utils.Model
